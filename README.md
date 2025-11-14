@@ -66,6 +66,7 @@ Each folder contains its own solution file (`*.sln`) so you can run the demos in
 - [OpenIddict Documentation](https://documentation.openiddict.com/)
 - [ASP.NET Core Identity Overview](https://learn.microsoft.com/aspnet/core/security/authentication/identity)
 - [Entity Framework Core Migrations](https://learn.microsoft.com/ef/core/managing-schemas/migrations)
+- [OpenIddict Samples Repository](https://github.com/openiddict/openiddict-samples)
 - Presentation slides: [PowerPoint](dnc-OpenIddict.pptx) | [PDF](dnc-OpenIddict.pdf)
 
 ## Feedback & Contributions
