@@ -72,3 +72,7 @@ Each folder contains its own solution file (`*.sln`) so you can run the demos in
 ## Feedback & Contributions
 
 Feedback is welcome! Open an issue or submit a pull request with improvements or questions.
+
+## License
+
+This repository is licensed under the [Apache License 2.0](LICENSE). See [NOTICE](NOTICE) for attribution details, including code derived from the [openiddict/openiddict-samples](https://github.com/openiddict/openiddict-samples) project.
